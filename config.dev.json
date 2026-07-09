@@ -17,15 +17,15 @@
     "ignoreCommand": []
   },
   "adminBot": [
-    "61561648169981"
+    "61585694014120"
   ],
   "whiteListMode": {
     "enable": false,
-    "whiteListIds": [],
+    "whiteListIds": [61591888167479],
     "notes": "if you enable this feature, only the ids in the whiteListIds section can use the bot"
   },
-  "nickNameBot": "➤『 𝙲𝚊𝚜𝚜𝚞𝚍𝚢 𝄞𝙶𝙿𝚃 』☜ヅ",
-  "prefix": "-",
+  "nickNameBot": "➤『 𝑶𝑪𝑻𝑨𝑽𝑰𝑶 𝑾𝑰𝑵𝑨 』",
+  "prefix": "!",
   "database": {
     "type": "sqlite",
     "uriMongodb": "",
